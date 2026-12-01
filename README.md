@@ -1,6 +1,6 @@
 # Battery Angel
 
-Simple battery-saver app for Android (made for a Redmi 9A, MIUI 12). Sideload only.
+Simple battery-saver app for Android.
 
 ## Build the APK
 1. Install Android Studio (it brings the Android SDK and JDK 17).
